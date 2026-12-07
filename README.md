@@ -1,29 +1,28 @@
 # Lucky Block Addon
 
-Break Lucky Blocks and discover random rewards!
+Break Lucky Blocks to get random items, blocks, mobs, and rare structures.
 
-## Features
+## Blocks & Items
 
-- **Lucky Block:** Break it to get random Minecraft items.
-- **Addon Compatibility:** Supports items and blocks from other addons, allowing their custom content to appear in Lucky Block rewards.
-- **Loot Bags:** Open loot bags to receive different types of rewards.
+### Lucky Block
+- Can be crafted and found in your world.
+- Breaking a Lucky Block can drop a random item, place a random block, spawn a random mob, or rarely spawn a small structure.
+- Works with other addons too, so custom items, blocks, and mobs from installed addons can also appear.
 
-## Loot Bags
-
-### Basic Loot Bag
+### Lootbag Basic
 - Can be crafted.
-- Drops only vanilla Minecraft items.
+- Use it to get random vanilla Minecraft items.
 
-### Ultimate Loot Bag
+### Lootbag Ultimate
 - Cannot be crafted.
-- Can be found in loot chests, such as village chests.
-- Can drop both Minecraft items and items from other addons.
+- Can be found in loot chests around the world, such as village chests.
+- Use it to get random items from both Minecraft and any other installed addons.
 
-## Compatibility
-Designed to support custom items and blocks from other addons.
-
-Have fun breaking Lucky Blocks and discovering amazing rewards!
-
+## Structures
+Sometimes breaking a Lucky Block will spawn a small structure instead of a single drop:
+- **Vanilla-style & Houses:** Igloo, Desert Pyramid, Pillager Tower, Desert Well, Oak Cabin, Blacksmith Forge, Scarecrow, and Deepslate Crypt.
+- **Traps:** TNT Cage and Lava Pit.
+- **Random Loot:** Many structures include chests, barrels, or loot blocks that generate random items and blocks—including items and blocks from other addons.
 
 ## Copyright
 

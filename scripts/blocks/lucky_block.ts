@@ -1,7 +1,10 @@
 import { BlockComponentBlockBreakEvent, BlockTypes, EntityTypes, GameMode, ItemStack, ItemTypes, Player, system, type Block } from "@minecraft/server";
-import BlockIDs from "../data/BlockIDs"
+import { isBannedBlockId } from "../utilities/randomLoot";
+import { spawnRandomStructure } from "../utilities/structureSpawner";
 
-type SpawnType = "Entity" | "Item" | "BLock";
+type SpawnType = "Entity" | "Item" | "BLock" | "Structure";
+
+const STRUCTURE_SPAWN_CHANCE = 0.05;
 
 class luckyblock {
   
@@ -19,9 +22,9 @@ class luckyblock {
     }
     
     private spawn(): void {
-
-        // console.log(this.getRandomNum(10));
-        
+        if (Math.random() < STRUCTURE_SPAWN_CHANCE && this.spawnStructure()) {
+            return;
+        }
         
         let spawnCetagaris: {
             type: SpawnType
@@ -67,15 +70,7 @@ class luckyblock {
     }
 
     private bloclIds(spawnTypeID: string): boolean {
-        if (
-          BlockIDs.includes(spawnTypeID) ||
-          spawnTypeID.startsWith("minecraft:element") ||
-          spawnTypeID.startsWith("minecraft:light_block") ||
-          spawnTypeID.includes("minecraft:hard_stained_glass_pane") ||
-          spawnTypeID.includes("minecraft:hard_stained_glass")
-        )
-          return true;
-        return false;
+        return isBannedBlockId(spawnTypeID);
     }
 
     private getEntityID(): string | undefined {
@@ -94,6 +89,10 @@ class luckyblock {
         let allBlockIDs = BlockTypes.getAll();
         let num = getRandomNum(allBlockIDs.length);
         return allBlockIDs[num]?.id;
+    }
+
+    private spawnStructure(): boolean {
+        return spawnRandomStructure(this.block.dimension, this.block.location);
     }
 
 }

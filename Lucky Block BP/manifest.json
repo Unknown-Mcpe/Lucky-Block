@@ -7,7 +7,7 @@
     ]
   },
   "header": {
-    "name": "Lucky Block V1.0.1",
+    "name": "Lucky Block V1.1.0",
     "description": "Lucky Block But With Bed luck",
     "min_engine_version": [
       1,
@@ -15,7 +15,7 @@
       90
     ],
     "uuid": "5d779b08-1d38-45da-9e75-6b6ce5183110",
-    "version": "1.0.1"
+    "version": "1.1.0"
   },
   "modules": [
     {
@@ -42,7 +42,7 @@
   "dependencies": [
     {
       "uuid": "9df7b4c4-4c7e-4af5-acfd-9d77a1f2c5a6",
-      "version": "1.0.1"
+      "version": "1.1.0"
     },
     {
       "module_name": "@minecraft/server",
